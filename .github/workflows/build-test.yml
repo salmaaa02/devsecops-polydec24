@@ -16,6 +16,8 @@ jobs:
           node-version: 20
       - name: install dependencies
         run: npm install
+      - name: SAC vulnerability detection
+        run: npm audit
       - name: run build 
         run: npm run build 
       - name: test app 
