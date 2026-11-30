@@ -1,0 +1,10 @@
+name: hello-world-text
+on: [push, workflow_dispatch]
+jobs:
+   hello-text:
+      runs-on: ubuntu-latest
+      steps:
+         - name: the-checkout
+           uses: actions/checkout@4
+         - name: show hello-world.txt
+           uses : cat "hello-world.txt"
