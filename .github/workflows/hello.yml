@@ -7,4 +7,4 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
       - name:  Show hello file
-        run: cat demo-files/hello_world.txt
+                run: cat hello_world.txt
