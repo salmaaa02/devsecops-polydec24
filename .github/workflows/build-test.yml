@@ -15,7 +15,7 @@ jobs:
         with:
           node-version: 20
       - name: install dependencies
-        run: npm ci
+        run: npm install
       - name: run build 
         run: npm run build 
       - name: test app 
