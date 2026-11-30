@@ -18,12 +18,8 @@ jobs:
         run: npm install
       - name: SAC vulnerability detection
         run: npm audit
-      - name: Run SAST check
-        uses: IvanKuchin/SAST@v1
-        with:
-          GITHUB_TOKEN: ${{ github.token }}
-        env:
-          LOG_VERBOSE: true
+      - name: Bearer-SAST
+        uses: bearer/bearer-action@v2
       - name: run build 
         run: npm run build 
       - name: test app 
